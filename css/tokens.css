@@ -1,0 +1,56 @@
+/* Direção (unslop)
+   Produto: treinador para técnicos de NOC se prepararem para as provas N2 e N3 praticando decisões, não decorando.
+   Caráter: exato, noturno, sereno sob pressão.
+   Mundo: sala de NOC às 3h e a frente de um rack — painel metálico, LEDs de status, saída de terminal.
+   Momentos: o rack no topo (único lugar com cor rica) e a saída de terminal dentro da questão.
+   Assinatura: o LED de status de cada U, levado para a etiqueta de tema de cada questão. */
+
+:root {
+  color-scheme: light dark;
+
+  /* rampa neutra "ink", quase cinza */
+  --bg: light-dark(#f5f7fa, #0b0d14);
+  --card: light-dark(#ffffff, #11141c);
+  --raised: light-dark(#eceff4, #1a1e28);
+  --deep: light-dark(#e4e8ee, #07080d);
+  --text: light-dark(#111827, #eef0f5);
+  --text-2: light-dark(#4b5565, #a3a9b8);
+  --muted: light-dark(#6b7487, #7a8296);
+  --hair: light-dark(rgb(17 24 39 / .08), rgb(238 240 245 / .08));
+  --hair-2: light-dark(rgb(17 24 39 / .16), rgb(238 240 245 / .14));
+
+  /* um acento, tirado do LED: azul-céu (mais escuro no claro para contraste) */
+  --accent: light-dark(#0b6aa8, #8fd3ff);
+  --accent-soft: light-dark(rgb(11 106 168 / .08), rgb(143 211 255 / .1));
+
+  /* botão principal: tinta cheia no claro, off-white no escuro */
+  --pri: light-dark(#111827, #eef0f5);
+  --on-pri: light-dark(#ffffff, #0b0d14);
+
+  /* semânticas, só com significado */
+  --pos: light-dark(#15803d, #4cc38a);
+  --neg: light-dark(#c62a55, #f0607f);
+  --pos-soft: light-dark(rgb(21 128 61 / .07), rgb(76 195 138 / .1));
+  --neg-soft: light-dark(rgb(198 42 85 / .07), rgb(240 96 127 / .1));
+
+  /* faixa do topo: noite da sala de NOC, nos dois temas */
+  --night: #0b0d14;
+  --night-2: #11141c;
+  --night-text: #eef0f5;
+  --night-text-2: #a3a9b8;
+  --night-hair: rgb(238 240 245 / .1);
+  --led: #8fd3ff;
+
+  --r-xs: 6px;
+  --r-sm: 8px;
+  --r: 12px;
+  --r-lg: 16px;
+  --shadow: light-dark(0 1px 2px rgb(0 0 0 / .05), none);
+  --shadow-float: light-dark(0 8px 24px rgb(0 0 0 / .06), none);
+
+  --font: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --mono: "IBM Plex Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+:root[data-theme=light] { color-scheme: light; }
+:root[data-theme=dark] { color-scheme: dark; }
